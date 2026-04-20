@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="km" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - YOS CHANCHESDA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;700&family=Inter:wght@300;400;700&display=swap');
+        
+        :root {
+            --khmer-font: 'Kantumruy Pro', sans-serif;
+            --english-font: 'Inter', sans-serif;
+        }
+
+        body {
+            font-family: var(--khmer-font);
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+
+        .profile-frame {
+            position: relative;
+        }
+
+        .profile-frame::before {
+            content: '';
+            position: absolute;
+            top: -15px;
+            left: -15px;
+            width: 100%;
+            height: 100%;
+            border: 4px solid #3b82f6;
+            border-radius: 1rem;
+            z-index: 0;
+            opacity: 0.3;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 transition-colors duration-300 dark:bg-gray-900 dark:text-white">
+
+    <nav class="fixed w-full z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border-b border-gray-200 dark:border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0">
+                    <span class="text-2xl font-bold gradient-text">DevPortfolio</span>
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8 font-medium">
+                        <a href="#home" data-key="nav-home" class="hover:text-blue-500 transition-colors">Home</a>
+                        <a href="#about" data-key="nav-about" class="hover:text-blue-500 transition-colors">About</a>
+                        <a href="#skills" data-key="nav-skills" class="hover:text-blue-500 transition-colors">Skills</a>
+                        <a href="#contact" data-key="nav-contact" class="hover:text-blue-500 transition-colors">Contact</a>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-2 md:gap-4">
+                    <div class="flex items-center bg-gray-100 dark:bg-gray-800 rounded-lg p-1">
+                        <button onclick="setLanguage('km')" id="btn-km" class="px-2 py-1 text-xs rounded-md transition-all">KH</button>
+                        <button onclick="setLanguage('en')" id="btn-en" class="px-2 py-1 text-xs rounded-md transition-all">EN</button>
+                    </div>
+
+                    <button id="theme-toggle" class="p-2 w-10 h-10 flex items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-800 hover:ring-2 ring-blue-500 transition-all">
+                        <i id="theme-icon" class="fas fa-moon text-blue-500"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-32 pb-20 md:pt-48 md:pb-32 px-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="text-5xl md:text-8xl font-extrabold mb-6 tracking-tight">
+                <span class="gradient-text" data-key="user-name">YOS CHANCHESDA</span>
+            </h1>
+            <h3 class="text-2xl md:text-3xl font-bold mb-6 text-gray-700 dark:text-gray-300">
+                <span data-key="hero-title-1">Professional</span> <span class="text-blue-600">Full-Stack Developer</span>
+            </h3>
+            <p class="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto text-lg mb-10" data-key="hero-desc">
+                I specialize in building high-quality, innovative web and mobile applications.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#contact" class="px-8 py-3 bg-blue-600 text-white rounded-full font-medium hover:bg-blue-700 transition-all shadow-lg shadow-blue-500/30" data-key="btn-view-work">Contact Me</a>
+                <a href="mailto:chesdalove12@gmail.com" class="px-8 py-3 border border-gray-300 dark:border-gray-700 rounded-full font-medium hover:bg-gray-100 dark:hover:bg-gray-800 transition-all" data-key="btn-email">Email Me</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-white dark:bg-gray-800 transition-colors">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="relative flex justify-center">
+                    <div class="profile-frame">
+                        <img src="mem5.jpg" alt="YOS CHANCHESDA" class="relative z-10 w-full max-w-sm h-auto rounded-2xl shadow-2xl object-cover border-4 border-white dark:border-gray-700" onerror="this.src='https://via.placeholder.com/400x500?text=YOS+CHANCHESDA'">
+                    </div>
+                </div>
+                <div>
+                    <div class="inline-block px-3 py-1 bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-full text-sm font-bold mb-4 uppercase tracking-widest">About Me</div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6" data-key="about-title">About Me</h2>
+                    <p class="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed text-lg" data-key="about-desc">
+                        I am a software developer passionate about solving complex problems and creating new technologies.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-check-circle text-blue-500"></i>
+                            <span data-key="about-list-1">Designing attractive and modern websites</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-check-circle text-blue-500"></i>
+                            <span data-key="about-list-2">Developing secure database systems</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-20 bg-gray-50 dark:bg-gray-900 transition-colors">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-12" data-key="nav-skills">Skills</h2>
+            <div class="flex flex-wrap justify-center gap-6">
+                <div class="px-6 py-3 bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 font-bold">HTML/CSS</div>
+                <div class="px-6 py-3 bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 font-bold">JavaScript</div>
+                <div class="px-6 py-3 bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 font-bold">Tailwind</div>
+                <div class="px-6 py-3 bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 font-bold">Node.js</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-white dark:bg-gray-800 transition-colors">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4" data-key="contact-title">Contact Me</h2>
+                <p class="text-gray-600 dark:text-gray-400" data-key="contact-subtitle">Have a project in mind? Let's talk!</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-12 text-center">
+                <a href="mailto:chesdalove12@gmail.com" class="p-6 bg-gray-50 dark:bg-gray-900 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 card-hover">
+                    <div class="w-12 h-12 bg-blue-100 dark:bg-blue-900/30 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-envelope text-blue-600"></i>
+                    </div>
+                    <h3 class="font-bold mb-1" data-key="card-email">Email</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 break-all">chesdalove12@gmail.com</p>
+                </a>
+                <a href="https://t.me/CheSdaOVR" target="_blank" class="p-6 bg-gray-50 dark:bg-gray-900 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 card-hover">
+                    <div class="w-12 h-12 bg-purple-100 dark:bg-purple-900/30 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fab fa-telegram text-purple-600"></i>
+                    </div>
+                    <h3 class="font-bold mb-1">Telegram</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-400">@CheSdaOVR</p>
+                </a>
+                <a href="tel:+855966112245" class="p-6 bg-gray-50 dark:bg-gray-900 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 card-hover">
+                    <div class="w-12 h-12 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-phone text-green-600"></i>
+                    </div>
+                    <h3 class="font-bold mb-1" data-key="card-phone">Phone</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-400">+855 96 611 22 45</p>
+                </a>
+            </div>
+
+            <form id="contactForm" class="space-y-6 bg-gray-50 dark:bg-gray-900 p-8 rounded-2xl shadow-lg border border-gray-100 dark:border-gray-700">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium mb-2" data-key="form-name">Name</label>
+                        <input id="form-name-input" type="text" required class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-700 dark:bg-gray-900 focus:ring-2 focus:ring-blue-500 outline-none transition-all">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2" data-key="form-email">Email</label>
+                        <input id="form-email-input" type="email" required class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-700 dark:bg-gray-900 focus:ring-2 focus:ring-blue-500 outline-none transition-all">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium mb-2" data-key="form-msg">Your Message</label>
+                    <textarea id="form-msg-input" rows="5" required class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-700 dark:bg-gray-900 focus:ring-2 focus:ring-blue-500 outline-none transition-all"></textarea>
+                </div>
+                <button type="submit" class="w-full py-4 bg-blue-600 text-white rounded-lg font-bold hover:bg-blue-700 transition-all shadow-lg shadow-blue-500/30 active:scale-[0.98]" data-key="btn-send">Send Message</button>
+            </form>
+            <div id="statusMessage" class="hidden mt-4 p-4 rounded-lg text-center font-medium"></div>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800 text-center">
+        <p class="text-sm text-gray-500">&copy; 2026 All Rights Reserved by YOS CHANCHESDA</p>
+    </footer>
+
+    <script>
+        // ... (Same translations as before) ...
+        const translations = {
+            km: {
+                'nav-home': 'ទំព័រដើម', 'nav-about': 'អំពីខ្ញុំ', 'nav-skills': 'ជំនាញ', 'nav-contact': 'ទាក់ទង',
+                'user-name': 'យស់ ចាន់ជេស្ដា', 'hero-title-1': 'អ្នកអភិវឌ្ឍន៍',
+                'hero-desc': 'ខ្ញុំមានជំនាញក្នុងការបង្កើតគេហទំព័រ និងកម្មវិធីទូរស័ព្ទប្រកបដោយភាពច្នៃប្រឌិត។',
+                'btn-view-work': 'ជួលខ្ញុំ', 'btn-email': 'ផ្ញើអ៊ីមែល',
+                'about-title': 'អំពីខ្លួនខ្ញុំ', 'about-desc': 'ខ្ញុំគឺជាអ្នកសរសេរកម្មវិធីម្នាក់ដែលស្រលាញ់ការដោះស្រាយបញ្ហាស្មុគស្មាញ។',
+                'about-list-1': 'រចនា Website ឱ្យមានភាពទាក់ទាញ', 'about-list-2': 'អភិវវឌ្ឍន៍ប្រព័ន្ធគ្រប់គ្រងទិន្នន័យ',
+                'contact-title': 'ទាក់ទងមកខ្ញុំ', 'contact-subtitle': 'តើអ្នកមានគម្រោងចង់សហការមែនទេ?',
+                'card-email': 'អ៊ីមែល', 'card-phone': 'ទូរស័ព្ទ',
+                'form-name': 'ឈ្មោះ', 'form-email': 'អ៊ីមែល', 'form-msg': 'សាររបស់អ្នក', 'btn-send': 'ផ្ញើសារឥឡូវនេះ'
+            },
+            en: {
+                'nav-home': 'Home', 'nav-about': 'About', 'nav-skills': 'Skills', 'nav-contact': 'Contact',
+                'user-name': 'YOS CHANCHESDA', 'hero-title-1': 'Professional',
+                'hero-desc': 'I specialize in building high-quality, innovative web and mobile applications.',
+                'btn-view-work': 'Hire Me', 'btn-email': 'Email Me',
+                'about-title': 'About Me', 'about-desc': 'I am a software developer passionate about solving complex problems.',
+                'about-list-1': 'Designing attractive websites', 'about-list-2': 'Developing secure database systems',
+                'contact-title': 'Contact Me', 'contact-subtitle': "Have a project in mind? Let's talk!",
+                'card-email': 'Email', 'card-phone': 'Phone',
+                'form-name': 'Name', 'form-email': 'Email', 'form-msg': 'Your Message', 'btn-send': 'Send Message'
+            }
+        };
+
+        function setLanguage(lang) {
+            document.querySelectorAll('[data-key]').forEach(el => {
+                const key = el.getAttribute('data-key');
+                if (translations[lang][key]) el.textContent = translations[lang][key];
+            });
+            const btnKm = document.getElementById('btn-km');
+            const btnEn = document.getElementById('btn-en');
+            if (lang === 'km') {
+                document.documentElement.lang = 'km';
+                document.body.style.fontFamily = 'var(--khmer-font)';
+                btnKm.className = 'px-2 py-1 text-xs rounded-md transition-all bg-blue-500 text-white shadow-sm font-bold';
+                btnEn.className = 'px-2 py-1 text-xs rounded-md transition-all text-gray-500';
+            } else {
+                document.documentElement.lang = 'en';
+                document.body.style.fontFamily = 'var(--english-font)';
+                btnEn.className = 'px-2 py-1 text-xs rounded-md transition-all bg-blue-500 text-white shadow-sm font-bold';
+                btnKm.className = 'px-2 py-1 text-xs rounded-md transition-all text-gray-500';
+            }
+            localStorage.setItem('preferred-lang', lang);
+        }
+
+        setLanguage(localStorage.getItem('preferred-lang') || 'en');
+
+        const themeToggle = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+        const html = document.documentElement;
+
+        function updateTheme(isDark) {
+            if (isDark) {
+                html.classList.add('dark');
+                themeIcon.classList.replace('fa-moon', 'fa-sun');
+                localStorage.setItem('theme', 'dark');
+            } else {
+                html.classList.remove('dark');
+                themeIcon.classList.replace('fa-sun', 'fa-moon');
+                localStorage.setItem('theme', 'light');
+            }
+        }
+
+        themeToggle.addEventListener('click', () => updateTheme(!html.classList.contains('dark')));
+        updateTheme(localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches));
+
+        // FIXED: Contact form now pulls data from inputs
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('form-name-input').value;
+            const message = document.getElementById('form-msg-input').value;
+            const status = document.getElementById('statusMessage');
+            
+            status.textContent = "Opening email client...";
+            status.className = "mt-4 p-4 rounded-lg text-center bg-blue-100 text-blue-700 dark:bg-blue-900/30";
+            status.classList.remove('hidden');
+            
+            setTimeout(() => {
+                window.location.href = `mailto:chesdalove12@gmail.com?subject=Inquiry from ${name}&body=${encodeURIComponent(message)}`;
+                status.classList.add('hidden');
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
